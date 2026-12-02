@@ -71,3 +71,4 @@ php bin/console doctrine:fixtures:load -n
 - Les prix sont des `float` : avec un type `DECIMAL`, Doctrine manipule des chaînes de caractères et le Serializer
   refuserait un nombre en entrée.
 # commerce-api
+# commerce-api
