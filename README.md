@@ -70,3 +70,4 @@ php bin/console doctrine:fixtures:load -n
 - `Product::$category` est facultatif, pour pouvoir créer un produit par l'API sans gérer la relation dès la séance 1.
 - Les prix sont des `float` : avec un type `DECIMAL`, Doctrine manipule des chaînes de caractères et le Serializer
   refuserait un nombre en entrée.
+# commerce-api
